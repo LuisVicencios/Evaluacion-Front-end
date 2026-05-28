@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CosmoVanguardia | Turismo Espacial e Interestelar</title>
+    <!-- Importación de fuentes premium desde Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Enlace a la hoja de estilos externa CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- CABECERA: Barra de navegación fija superior -->
+    <header class="header-principal">
+        <div class="contenedor header-flex">
+            <a href="#inicio" class="logo">
+                <span class="logo-icono">✦</span> CosmoVanguardia
+            </a>
+            <nav class="nav-principal" id="menu-navegacion">
+                <a href="#inicio" class="nav-enlace">Inicio</a>
+                <a href="#destinos" class="nav-enlace">Destinos</a>
+                <a href="#naves" class="nav-enlace">Naves</a>
+                <a href="#planificador" class="nav-enlace">Planificar Viaje</a>
+            </nav>
+            <div class="header-cta">
+                <a href="#planificador" class="boton boton-secundario">Reservar Salto</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- SECCIÓN HERO: Bienvenida impactante -->
+        <section id="inicio" class="seccion-hero">
+            <div class="contenedor hero-grid">
+                <div class="hero-contenido">
+                    <span class="etiqueta-destacada">Próxima Salida: Junio 2026</span>
+                    <h1 class="hero-titulo">El Universo te Espera. Viaja Más Allá de los Límites.</h1>
+                    <p class="hero-descripcion">
+                        Reserva hoy tu expedición interestelar a mundos inexplorados con la tecnología de propulsión de distorsión más segura y avanzada del siglo XXII. Gravedad cero, lujos infinitos y la inmensidad del cosmos a tu alcance.
+                    </p>
+                    <div class="hero-acciones">
+                        <a href="#destinos" class="boton boton-primario">Explorar Destinos</a>
+                        <a href="#planificador" class="boton boton-terciario">Planificador de Vuelo ➔</a>
+                    </div>
+                </div>
+                <div class="hero-imagen-wrapper">
+                    <!-- La imagen real se generará e incluirá en la fase de estilos -->
+                    <img src="assets/hero_space.png" alt="Explorador observando nave interestelar en el espacio profundo" class="hero-imagen-visual">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DESTINOS: Tarjetas de destinos espaciales (Flexbox) -->
+        <section id="destinos" class="seccion-destinos">
+            <div class="contenedor">
+                <div class="seccion-encabezado">
+                    <span class="subtitulo-seccion">Catálogo Cósmico</span>
+                    <h2 class="titulo-seccion">Elige tu Próximo Destino</h2>
+                    <p class="descripcion-seccion">Mundos lejanos terraformados y maravillas naturales del cosmos listos para ser descubiertos.</p>
+                </div>
+
+                <div class="destinos-flex-container">
+                    <!-- Tarjeta Destino 1: Marte -->
+                    <article class="destino-tarjeta">
+                        <div class="destino-imagen-box">
+                            <img src="assets/dest_mars.png" alt="Domo habitacional en el cráter de Marte" class="destino-imagen">
+                            <span class="destino-categoria">Planeta Rojo</span>
+                        </div>
+                        <div class="destino-info">
+                            <h3 class="destino-titulo">Marte: Domos de Olympus</h3>
+                            <p class="destino-descripcion">
+                                Habita la base científica más avanzada en las faldas de Olympus Mons. Explora los cañones de Valles Marineris y experimenta la vida con 1/3 de la gravedad terrestre.
+                            </p>
+                            <ul class="destino-detalles">
+                                <li><strong>Duración:</strong> 15 Días Terrestres</li>
+                                <li><strong>Hospedaje:</strong> Domo Geodésico Premium</li>
+                                <li><strong>Temperatura Promedio:</strong> -55° C (interior regulado)</li>
+                            </ul>
+                            <div class="destino-precio-reserva">
+                                <div class="destino-precio">
+                                    <span class="precio-label">Desde</span>
+                                    <span class="precio-monto">CLP 12.5M</span>
+                                </div>
+                                <a href="#planificador" class="boton-tarjeta-cta">Reservar ➔</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta Destino 2: Luna Europa -->
+                    <article class="destino-tarjeta">
+                        <div class="destino-imagen-box">
+                            <img src="assets/dest_europa.png" alt="Submarino de exploración bajo el hielo de Europa" class="destino-imagen">
+                            <span class="destino-categoria">Luna de Júpiter</span>
+                        </div>
+                        <div class="destino-info">
+                            <h3 class="destino-titulo">Europa: Océano Subsuperficial</h3>
+                            <p class="destino-descripcion">
+                                Sumérgete en el océano líquido protegido por kilómetros de hielo perpetuo. Disfruta de la vista de Júpiter flotando sobre el horizonte helado y visita el hotel submarino Hydro-Abyss.
+                            </p>
+                            <ul class="destino-detalles">
+                                <li><strong>Duración:</strong> 45 Días Terrestres</li>
+                                <li><strong>Hospedaje:</strong> Módulo Submarino Presurizado</li>
+                                <li><strong>Atracción Principal:</strong> Safari Abisal Térmico</li>
+                            </ul>
+                            <div class="destino-precio-reserva">
+                                <div class="destino-precio">
+                                    <span class="precio-label">Desde</span>
+                                    <span class="precio-monto">CLP 45.0M</span>
+                                </div>
+                                <a href="#planificador" class="boton-tarjeta-cta">Reservar ➔</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta Destino 3: Nebulosa de Orión -->
+                    <article class="destino-tarjeta">
+                        <div class="destino-imagen-box">
+                            <img src="assets/dest_orion.png" alt="Estación de observación frente a la Nebulosa de Orión" class="destino-imagen">
+                            <span class="destino-categoria">Espacio Profundo</span>
+                        </div>
+                        <div class="destino-info">
+                            <h3 class="destino-titulo">Nebulosa de Orión: Vivero Estelar</h3>
+                            <p class="destino-descripcion">
+                                Navega en los bordes de la nebulosa más brillante del cielo nocturno. Sé testigo del nacimiento de nuevas estrellas desde el observatorio panorámico del crucero estelar Zenith.
+                            </p>
+                            <ul class="destino-detalles">
+                                <li><strong>Duración:</strong> 90 Días Terrestres</li>
+                                <li><strong>Hospedaje:</strong> Camarote Presidencial en Nave Nodriza</li>
+                                <li><strong>Espectáculo:</strong> Tormentas de Plasma Estelares</li>
+                            </ul>
+                            <div class="destino-precio-reserva">
+                                <div class="destino-precio">
+                                    <span class="precio-label">Desde</span>
+                                    <span class="precio-monto">CLP 120.0M</span>
+                                </div>
+                                <a href="#planificador" class="boton-tarjeta-cta">Reservar ➔</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN EXPERIENCIA / FLOTA -->
+        <section id="naves" class="seccion-experiencia">
+            <div class="contenedor">
+                <div class="seccion-encabezado">
+                    <span class="subtitulo-seccion">Ingeniería del Futuro</span>
+                    <h2 class="titulo-seccion">Nuestra Flota de Vanguardia</h2>
+                    <p class="descripcion-seccion">Viaja con total seguridad a bordo de naves impulsadas por fusión nuclear y blindadas contra radiación cósmica.</p>
+                </div>
+
+                <div class="experiencia-flex-container">
+                    <div class="experiencia-columna-texto">
+                        <div class="experiencia-item">
+                            <div class="experiencia-icono">🚀</div>
+                            <div class="experiencia-info-texto">
+                                <h4>Crucero de Lujo 'Aetheris'</h4>
+                                <p>Equipado con un anillo de gravedad artificial giratorio de 1.0G, suites panorámicas de 360 grados, spa de hidroterapia lunar y cocina molecular de tres estrellas Michelin.</p>
+                            </div>
+                        </div>
+
+                        <div class="experiencia-item">
+                            <div class="experiencia-icono">🛸</div>
+                            <div class="experiencia-info-texto">
+                                <h4>Lanzadera Rápida 'Vortex Class'</h4>
+                                <p>Diseñada para saltos rápidos intra-sistema. Propulsores de iones avanzados que reducen a la mitad el tiempo de traslado hacia la Luna y Marte sin comprometer la comodidad.</p>
+                            </div>
+                        </div>
+
+                        <div class="experiencia-item">
+                            <div class="experiencia-icono">🛡️</div>
+                            <div class="experiencia-info-texto">
+                                <h4>Seguridad Definitiva (Escudo cuántico)</h4>
+                                <p>Todas nuestras unidades cuentan con reflectores de campo electromagnético doble contra tormentas solares y micro-meteoritos, garantizando un viaje 100% libre de riesgos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="experiencia-columna-caracteristicas">
+                        <div class="tarjeta-destacada-experiencia">
+                            <h3>¿Por qué elegir CosmoVanguardia?</h3>
+                            <p>Somos la primera agencia de turismo espacial acreditada por la Federación Planetaria Unida, acumulando más de 1,200 saltos exitosos sin incidentes.</p>
+                            <div class="estadisticas-flex">
+                                <div class="estadistica-box">
+                                    <span class="estadistica-numero">100%</span>
+                                    <span class="estadistica-label">Seguridad</span>
+                                </div>
+                                <div class="estadistica-box">
+                                    <span class="estadistica-numero">+1.2k</span>
+                                    <span class="estadistica-label">Pasajeros</span>
+                                </div>
+                                <div class="estadistica-box">
+                                    <span class="estadistica-numero">4</span>
+                                    <span class="estadistica-label">Bases Activas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN PLANIFICADOR: Formulario interactivo para el futuro usuario -->
+        <section id="planificador" class="seccion-planificador">
+            <div class="contenedor">
+                <div class="planificador-layout">
+                    <div class="planificador-info">
+                        <span class="etiqueta-form">Simulador de Salto</span>
+                        <h2>Planifica tu Salto Estelar</h2>
+                        <p>
+                            Completa el formulario de postulación a vuelo. Nuestro sistema evaluará tu perfil físico e historial orbital y un Oficial de Vuelo de CosmoVanguardia se pondrá en contacto contigo en menos de 24 horas terrestres.
+                        </p>
+                        <div class="planificador-puntos">
+                            <div class="punto-item">
+                                <span class="punto-check">✓</span>
+                                <span>Chequeo médico de gravedad cero incluido.</span>
+                            </div>
+                            <div class="punto-item">
+                                <span class="punto-check">✓</span>
+                                <span>Financiamiento galáctico disponible hasta en 60 cuotas.</span>
+                            </div>
+                            <div class="punto-item">
+                                <span class="punto-check">✓</span>
+                                <span>Seguro de rescate en el espacio profundo con cobertura del 100%.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planificador-formulario-box">
+                        <form action="#" method="POST" class="formulario-reserva" id="form-reservas">
+                            <div class="form-grupo-fila">
+                                <div class="form-control">
+                                    <label for="nombre">Nombre Completo *</label>
+                                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                                </div>
+                                <div class="form-control">
+                                    <label for="email">Correo Electrónico *</label>
+                                    <input type="email" id="email" name="email" placeholder="juan.perez@galaxia.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-grupo-fila">
+                                <div class="form-control">
+                                    <label for="origen">Puerto de Embarque *</label>
+                                    <select id="origen" name="origen" required>
+                                        <option value="" disabled selected>Selecciona origen</option>
+                                        <option value="andes">Tierra - Puerto Espacial Andes</option>
+                                        <option value="selene">Luna - Base Selene</option>
+                                        <option value="orbital-alfa">Estación Orbital Alfa (Órbita Baja)</option>
+                                    </select>
+                                </div>
+                                <div class="form-control">
+                                    <label for="destino-viaje">Destino Planificado *</label>
+                                    <select id="destino-viaje" name="destino" required>
+                                        <option value="" disabled selected>Selecciona destino</option>
+                                        <option value="marte">Marte - Domos de Olympus</option>
+                                        <option value="europa">Europa - Océano Subsuperficial</option>
+                                        <option value="orion">Nebulosa de Orión - Vivero Estelar</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-control">
+                                <label for="fecha">Fecha Tentativa de Lanzamiento *</label>
+                                <input type="date" id="fecha" name="fecha" required>
+                            </div>
+
+                            <!-- Radio buttons: Selección excluyente -->
+                            <div class="form-control">
+                                <label>Clase de Cabina *</label>
+                                <div class="radio-flex">
+                                    <label class="radio-label">
+                                        <input type="radio" name="clase" value="turista" checked required>
+                                        <span class="radio-custom"></span>
+                                        Turista Estelar
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="clase" value="business">
+                                        <span class="radio-custom"></span>
+                                        Business Premium
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="clase" value="gravity-zero">
+                                        <span class="radio-custom"></span>
+                                        Suite Gravitacional Cero
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Checkboxes: Selección múltiple -->
+                            <div class="form-control">
+                                <label>Servicios Adicionales (Opcionales)</label>
+                                <div class="checkbox-grid">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="servicios[]" value="caminata">
+                                        <span class="checkbox-custom"></span>
+                                        Caminata Espacial Guiada
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="servicios[]" value="traje">
+                                        <span class="checkbox-custom"></span>
+                                        Traje de Gravedad Adaptativo
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="servicios[]" value="gourmet">
+                                        <span class="checkbox-custom"></span>
+                                        Pensión Completa Gourmet Molecular
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-control">
+                                <label for="comentarios">Observaciones o Historial Médico Orbital</label>
+                                <textarea id="comentarios" name="comentarios" rows="3" placeholder="Detalla condiciones médicas de relevancia o vuelos suborbitales previos..."></textarea>
+                            </div>
+
+                            <div class="form-check-terminos">
+                                <label class="checkbox-label terminos-check">
+                                    <input type="checkbox" name="terminos" required>
+                                    <span class="checkbox-custom"></span>
+                                    Acepto el Código de Conducta Interplanetario y la liberación de responsabilidades gravitacionales. *
+                                </label>
+                            </div>
+
+                            <button type="submit" class="boton boton-formulario" id="btn-enviar-formulario">Iniciar Simulación de Vuelo</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA: Footer semántico -->
+    <footer class="footer-principal">
+        <div class="contenedor footer-grid">
+            <div class="footer-columna-info">
+                <a href="#inicio" class="logo footer-logo">✦ CosmoVanguardia</a>
+                <p class="footer-descripcion-texto">
+                    Llevando a la humanidad más allá del cielo desde 2098. Experiencias interestelares únicas con el mayor estándar de seguridad orbital y confort espacial del sistema solar.
+                </p>
+                <div class="social-flex">
+                    <a href="#" class="social-enlace" aria-label="Twitter Galáctico">𝕏</a>
+                    <a href="#" class="social-enlace" aria-label="YouTube Orbital">▶</a>
+                    <a href="#" class="social-enlace" aria-label="Discord de Vuelo">💬</a>
+                </div>
+            </div>
+
+            <div class="footer-columna-links">
+                <h4>Navegación</h4>
+                <ul class="footer-links-lista">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#destinos">Destinos</a></li>
+                    <li><a href="#naves">Naves de Flota</a></li>
+                    <li><a href="#planificador">Planificador</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columna-soporte">
+                <h4>Soporte Galáctico</h4>
+                <ul class="footer-links-lista">
+                    <li><a href="#">Centro de Ayuda</a></li>
+                    <li><a href="#">Protocolos Médicos</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                    <li><a href="#">Políticas de Cancelación Lunar</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-barra-derechos">
+            <div class="contenedor footer-barra-flex">
+                <p>&copy; 2026 CosmoVanguardia S.A. Todos los derechos reservados bajo la jurisdicción de la Federación Planetaria.</p>
+                <p class="footer-credito-evaluacion">Evaluación Sumativa 1 | Programación Front End</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
