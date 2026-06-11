@@ -18,7 +18,7 @@ const destinosData = [
     {
         id: 'mars',
         titulo: 'Marte: Domos de Olympus',
-        categoria: 'Planeta Rojo',
+        categoria: 'Planetas',
         imagen: 'assets/dest_mars.png',
         descripcion: 'Habita la base científica más avanzada en las faldas de Olympus Mons. Explora los cañones de Valles Marineris y experimenta la vida con 1/3 de la gravedad terrestre.',
         duracion: '15 Días Terrestres',
@@ -30,7 +30,7 @@ const destinosData = [
     {
         id: 'europa',
         titulo: 'Europa: Océano Subsuperficial',
-        categoria: 'Luna de Júpiter',
+        categoria: 'Lunas',
         imagen: 'assets/dest_europa.png',
         descripcion: 'Sumérgete en el océano líquido protegido por kilómetros de hielo perpetuo. Disfruta de la vista de Júpiter flotando sobre el horizonte helado y visita el hotel submarino Hydro-Abyss.',
         duracion: '45 Días Terrestres',
@@ -50,6 +50,42 @@ const destinosData = [
         detalleLabel: 'Espectáculo',
         detalleValor: 'Tormentas de Plasma Estelares',
         precio: 'CLP 120.0M'
+    },
+    {
+        id: 'titan',
+        titulo: 'Titán: Lagos de Metano',
+        categoria: 'Lunas',
+        imagen: 'assets/dest_titan.png',
+        descripcion: 'Explora los inmensos lagos de hidrocarburos líquidos bajo la densa atmósfera de la luna más grande de Saturno. Hospédate en la estación flotante Kraken-Outpost.',
+        duracion: '30 Días Terrestres',
+        hospedaje: 'Cúpula Flotante de Titanio',
+        detalleLabel: 'Atmósfera',
+        detalleValor: 'Densa (95% Nitrógeno)',
+        precio: 'CLP 28.5M'
+    },
+    {
+        id: 'kepler',
+        titulo: 'Kepler-186f: El Bosque Rojo',
+        categoria: 'Planetas',
+        imagen: 'assets/dest_kepler.png',
+        descripcion: 'Viaja al primer exoplaneta de tamaño terrestre descubierto en la zona habitable. Camina entre vegetación de tonalidad rojiza adaptada a una estrella enana roja.',
+        duracion: '120 Días Terrestres',
+        hospedaje: 'Domo de Vidrio cuántico',
+        detalleLabel: 'Gravedad',
+        detalleValor: '1.1G (estable)',
+        precio: 'CLP 180.0M'
+    },
+    {
+        id: 'ceres',
+        titulo: 'Estación Ceres: Cinturón de Asteroides',
+        categoria: 'Espacio Profundo',
+        imagen: 'assets/dest_ceres.png',
+        descripcion: 'Sé testigo del corazón minero y comercial de la expansión humana. Visita los túneles tallados en roca dentro del planeta enano más grande de nuestra franja orbital.',
+        duracion: '25 Días Terrestres',
+        hospedaje: 'Estación Habitacional Ceres-3',
+        detalleLabel: 'Actividad Principal',
+        detalleValor: 'Minería e Intercambio Cósmico',
+        precio: 'CLP 32.0M'
     }
 ];
 
@@ -178,12 +214,7 @@ const toggleFavorito = (id) => {
 window.seleccionarDestinoForm = (id) => {
     const selectDestino = document.querySelector('#destino-viaje');
     if (selectDestino) {
-        let valorOption = '';
-        if (id === 'mars') valorOption = 'marte';
-        if (id === 'europa') valorOption = 'europa';
-        if (id === 'orion') valorOption = 'orion';
-        
-        selectDestino.value = valorOption;
+        selectDestino.value = id === 'mars' ? 'marte' : id;
     }
 };
 
