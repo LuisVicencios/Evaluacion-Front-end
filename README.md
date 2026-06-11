@@ -81,13 +81,13 @@ Prompts utilizados para generar las ilustraciones iniciales (evitando el uso de 
 
 #### 1. Desarrollo de Lógica Interactiva (JavaScript Puro)
 *   **Prompt**:
-    ```text
-    Genera un archivo main.js en JavaScript puro que use variables let y const, estructuras de control if y ciclos (forEach, filter), arreglos y objetos, funciones personalizadas y funciones flecha, manipulación del DOM (querySelector, addEventListener e inyección HTML dinámico con innerHTML) para implementar: 1. Un sistema de favoritos persistente usando localStorage, 2. Búsqueda y filtrado dinámico de destinos en tiempo real, 3. Un modal interactivo para mostrar la telemetría y confirmación del formulario de simulación de vuelo al hacer submit sin recargar la página.
-    ```
-*   **Explicación**: Utilizado como guía para escribir la interactividad del buscador, botones de categoría, guardado persistente de favoritos y la confirmación mediante modal.
+
+    Genera un archivo main.js en JavaScript puro que use variables let y const, estructuras de control if y ciclos, arreglos y objetos, funciones personalizadas y funciones flecha, manipulacion del DOM para implementar: 1. Un sistema de favoritos persistente usando localStorage, 2. Busqueda y filtrado de destinos, 3. Un modal interactivo para mostrar la telemetria y confirmacion del formulario de simulacion de vuelo al hacer submit sin recargar la página.
+
+
 
 #### 2. Ampliación del Catálogo de Destinos (IA de Imagen)
-Prompts en español utilizados para generar las ilustraciones de los 3 nuevos destinos adicionales:
+Promptsutilizados para generar las ilustraciones de los 3 nuevos destinos adicionales:
 *   **Destino Titán (`dest_titan.png`)**:
     *   *Prompt*: `Un puesto de avanzada científica futurista flotando sobre un lago de metano líquido de color naranja oscuro en la luna Titán de Saturno, Saturno visible en el cielo oscuro y brumoso, arte digital fotorrealista, iluminación cinematográfica, relación de aspecto 16:9.`
 *   **Destino Kepler-186f (`dest_kepler.png`)**:
