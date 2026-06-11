@@ -46,52 +46,54 @@ Evaluacion Front End/
 
 ## 🤖 Registro de Prompts Utilizados
 
-Durante el desarrollo de este proyecto se empleó inteligencia artificial para agilizar la maquetación y potenciar la calidad visual. A continuación se detallan de forma individual y clara los prompts utilizados y la explicación de su propósito:
+Durante el desarrollo de este proyecto se empleó inteligencia artificial para la generación de la estructura, estilos, lógica y recursos visuales. A continuación, se detallan los prompts traducidos al español y separados según la evaluación correspondiente:
 
-### 1. Maquetación HTML5 Semántica
+### 🌟 Evaluación Sumativa 1: Maquetación, Estilos y Recursos Visuales
+
+#### 1. Estructura HTML5 Semántica
 *   **Prompt**:
     ```text
     Genera el código HTML5 semántico de una página de turismo interestelar con navegación, catálogo con tarjetas de destinos, sección de flota y formulario de reserva interactivo.
     ```
-*   **Explicación**: Se utilizó este prompt para obtener una estructura HTML5 base muy limpia que implementara de forma nativa los contenedores semánticos requeridos (`header`, `nav`, `main`, `section`, `article`, `footer`). Esto sirvió para agilizar la colocación de etiquetas y asegurar que el formulario de reservas contara con la variedad correcta de controles (inputs de texto, correo, selector select, radios de opción única, checkboxes de opción múltiple y textarea).
+*   **Explicación**: Utilizado para obtener el esqueleto semántico de la página (`header`, `nav`, `main`, `section`, `article`, `footer`) y todos los controles iniciales del formulario.
 
-### 2. Generación de Recursos Visuales (IA de Imagen)
-Para evitar el uso de marcadores de posición (*placeholders*) genéricos y elevar el nivel estético, se generaron imágenes fotorrealistas con la IA de imagen bajo los siguientes prompts:
-
-*   **Prompt para Hero Image (`hero_space.png`)**:
-    ```text
-    A sleek, highly detailed, futuristic spaceship cruising through a vibrant glowing nebula in deep space, digital art, cinematic lighting, photorealistic, 16:9 ratio, ultra high definition.
-    ```
-    *   *Propósito*: Crear una imagen de gran escala para el banner principal del sitio, representando una nave interestelar real y transmitiendo inmediatamente la temática de turismo espacial de lujo.
-*   **Prompt para Destino Marte (`dest_mars.png`)**:
-    ```text
-    Futuristic scientific colony with geodesic glass domes on the red sand dunes of Mars under a starry night, cinematic lighting, photorealistic, digital art, 16:9 ratio.
-    ```
-    *   *Propósito*: Representar de forma fotorrealista y atractiva la base científica "Domos de Olympus" en Marte, sirviendo como la portada de la primera tarjeta de destinos.
-*   **Prompt para Destino Europa (`dest_europa.png`)**:
-    ```text
-    An underwater exploration submarine with glowing lights under the thick ice layer of Jupiter's moon Europa, looking up at Jupiter visible through the transparent ice, photorealistic digital art.
-    ```
-    *   *Propósito*: Crear un recurso de gran belleza que represente la luna helada de Europa y la exploración submarina de su océano, ilustrando la segunda tarjeta de destinos.
-*   **Prompt para Destino Orión (`dest_orion.png`)**:
-    ```text
-    A high-tech space observation station floating in front of a majestic, colorful glowing stellar nursery in the Orion Nebula, purple and magenta gases, photorealistic digital art.
-    ```
-    *   *Propósito*: Aportar una imagen de espacio profundo llena de color neón (magenta y morado) que complemente de forma perfecta la paleta cromática del sitio en la tercera tarjeta de destinos.
-
-### 3. Desarrollo de Estilos CSS3 y Flexbox
+#### 2. Diseño de Estilos CSS3 y Flexbox
 *   **Prompt**:
     ```text
     Crea una hoja de estilos CSS3 moderna en modo oscuro, con variables de diseño, glassmorphism, flexbox para alinear menús y tarjetas, y efectos de iluminación neón en botones y campos de formulario.
     ```
-*   **Explicación**: Este prompt se utilizó para consolidar las variables de CSS3 (Design Tokens), configurar las fuentes premium (`Space Grotesk` y `Outfit`), y estructurar los Flexbox de modo que fueran adaptables a cualquier dispositivo (responsivos). Asimismo, facilitó las reglas de diseño para la estética *Glassmorphism* (paneles semitransparentes con bordes claros y desenfoque de fondo) y personalizó las casillas de verificación (checkboxes y radios) para lograr un acabado futurista de alta calidad.
+*   **Explicación**: Utilizado para establecer los tokens de diseño, tipografías premium, las clases Flexbox responsivas y el efecto de vidrio esmerilado translúcido con halos neón.
 
-### 4. Desarrollo de Interactividad con JavaScript Puro
+#### 3. Generación de Recursos Siderales (IA de Imagen)
+Prompts utilizados para generar las ilustraciones iniciales (evitando el uso de placeholders genéricos):
+*   **Imagen de Presentación (Hero - `hero_space.png`)**:
+    *   *Prompt*: `Una nave espacial futurista, elegante y muy detallada, navegando a través de una nebulosa brillante y vibrante en el espacio profundo, arte digital, iluminación cinematográfica, fotorrealista, relación de aspecto 16:9, definición ultra alta.`
+*   **Destino Marte (`dest_mars.png`)**:
+    *   *Prompt*: `Colonia científica futurista con domos geodésicos de vidrio sobre las dunas de arena roja de Marte bajo una noche estrellada, iluminación cinematográfica, fotorrealista, arte digital, relación de aspecto 16:9.`
+*   **Destino Europa (`dest_europa.png`)**:
+    *   *Prompt*: `Un submarino de exploración submarina con luces brillantes bajo la gruesa capa de hielo de la luna Europa de Júpiter, mirando hacia arriba a Júpiter visible a través del hielo transparente, arte digital fotorrealista, relación de aspecto 16:9.`
+*   **Destino Orión (`dest_orion.png`)**:
+    *   *Prompt*: `Una estación de observación espacial de alta tecnología flotando frente a un majestuoso y colorido vivero estelar brillante en la Nebulosa de Orión, gases púrpuras y magenta, arte digital fotorrealista, relación de aspecto 16:9.`
+
+---
+
+### 🚀 Evaluación Sumativa 2: Interactividad, Filtros y Lógica Dinámica con JavaScript
+
+#### 1. Desarrollo de Lógica Interactiva (JavaScript Puro)
 *   **Prompt**:
     ```text
     Genera un archivo main.js en JavaScript puro que use variables let y const, estructuras de control if y ciclos (forEach, filter), arreglos y objetos, funciones personalizadas y funciones flecha, manipulación del DOM (querySelector, addEventListener e inyección HTML dinámico con innerHTML) para implementar: 1. Un sistema de favoritos persistente usando localStorage, 2. Búsqueda y filtrado dinámico de destinos en tiempo real, 3. Un modal interactivo para mostrar la telemetría y confirmación del formulario de simulación de vuelo al hacer submit sin recargar la página.
     ```
-*   **Explicación**: Este prompt se utilizó para definir la lógica e interactividad dinámicas que conectan el catálogo de destinos con la barra de búsqueda y categorías, gestionando además la persistencia en el navegador local y la retroalimentación visual avanzada tras el envío del formulario.
+*   **Explicación**: Utilizado como guía para escribir la interactividad del buscador, botones de categoría, guardado persistente de favoritos y la confirmación mediante modal.
+
+#### 2. Ampliación del Catálogo de Destinos (IA de Imagen)
+Prompts en español utilizados para generar las ilustraciones de los 3 nuevos destinos adicionales:
+*   **Destino Titán (`dest_titan.png`)**:
+    *   *Prompt*: `Un puesto de avanzada científica futurista flotando sobre un lago de metano líquido de color naranja oscuro en la luna Titán de Saturno, Saturno visible en el cielo oscuro y brumoso, arte digital fotorrealista, iluminación cinematográfica, relación de aspecto 16:9.`
+*   **Destino Kepler-186f (`dest_kepler.png`)**:
+    *   *Prompt*: `Un majestuoso paisaje exoplanetario de Kepler-186f con plantas gigantes de follaje rojizo, soles gemelos poniéndose en el horizonte, domo de observación de alta tecnología, arte digital fotorrealista, iluminación cinematográfica, relación de aspecto 16:9.`
+*   **Destino Ceres (`dest_ceres.png`)**:
+    *   *Prompt*: `Una estación minera espacial masiva y futurista anclada dentro de un asteroide gris oscuro en el cinturón de asteroides, polvo brillante y sol distante, acoplamiento de nave espacial, arte digital fotorrealista, iluminación cinematográfica, relación de aspecto 16:9.`
 
 ---
 
