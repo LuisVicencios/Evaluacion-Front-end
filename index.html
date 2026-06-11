@@ -10,6 +10,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
     <!-- Enlace a la hoja de estilos externa CSS -->
     <link rel="stylesheet" href="styles.css">
+    <!-- Script de lógica interactiva -->
+    <script src="js/main.js" defer></script>
 </head>
 <body>
 
@@ -64,84 +66,25 @@
                     <p class="descripcion-seccion">Mundos lejanos terraformados y maravillas naturales del cosmos listos para ser descubiertos.</p>
                 </div>
 
-                <div class="destinos-flex-container">
-                    <!-- Tarjeta Destino 1: Marte -->
-                    <article class="destino-tarjeta">
-                        <div class="destino-imagen-box">
-                            <img src="assets/dest_mars.png" alt="Domo habitacional en el cráter de Marte" class="destino-imagen">
-                            <span class="destino-categoria">Planeta Rojo</span>
-                        </div>
-                        <div class="destino-info">
-                            <h3 class="destino-titulo">Marte: Domos de Olympus</h3>
-                            <p class="destino-descripcion">
-                                Habita la base científica más avanzada en las faldas de Olympus Mons. Explora los cañones de Valles Marineris y experimenta la vida con 1/3 de la gravedad terrestre.
-                            </p>
-                            <ul class="destino-detalles">
-                                <li><strong>Duración:</strong> 15 Días Terrestres</li>
-                                <li><strong>Hospedaje:</strong> Domo Geodésico Premium</li>
-                                <li><strong>Temperatura Promedio:</strong> -55° C (interior regulado)</li>
-                            </ul>
-                            <div class="destino-precio-reserva">
-                                <div class="destino-precio">
-                                    <span class="precio-label">Desde</span>
-                                    <span class="precio-monto">CLP 12.5M</span>
-                                </div>
-                                <a href="#planificador" class="boton-tarjeta-cta">Reservar ➔</a>
-                            </div>
-                        </div>
-                    </article>
+                <!-- PANEL DE BÚSQUEDA Y FILTRADO (Glassmorphic) -->
+                <div class="panel-filtros-glass">
+                    <div class="busqueda-wrapper">
+                        <span class="busqueda-icono">🔍</span>
+                        <input type="text" id="input-busqueda" placeholder="Buscar por planeta, luna, nebulosa..." aria-label="Buscar destino estelar">
+                    </div>
+                    <div class="categorias-wrapper">
+                        <button class="filtro-boton activo" data-categoria="todos">Todos</button>
+                        <button class="filtro-boton" data-categoria="Planeta Rojo">Planetas</button>
+                        <button class="filtro-boton" data-categoria="Luna de Júpiter">Lunas</button>
+                        <button class="filtro-boton" data-categoria="Espacio Profundo">Espacio Profundo</button>
+                    </div>
+                    <button id="btn-favoritos-toggle" class="boton-favoritos-filtro" aria-label="Mostrar solo favoritos">
+                        <span class="estrella-icono">✦</span> Ver Favoritos
+                    </button>
+                </div>
 
-                    <!-- Tarjeta Destino 2: Luna Europa -->
-                    <article class="destino-tarjeta">
-                        <div class="destino-imagen-box">
-                            <img src="assets/dest_europa.png" alt="Submarino de exploración bajo el hielo de Europa" class="destino-imagen">
-                            <span class="destino-categoria">Luna de Júpiter</span>
-                        </div>
-                        <div class="destino-info">
-                            <h3 class="destino-titulo">Europa: Océano Subsuperficial</h3>
-                            <p class="destino-descripcion">
-                                Sumérgete en el océano líquido protegido por kilómetros de hielo perpetuo. Disfruta de la vista de Júpiter flotando sobre el horizonte helado y visita el hotel submarino Hydro-Abyss.
-                            </p>
-                            <ul class="destino-detalles">
-                                <li><strong>Duración:</strong> 45 Días Terrestres</li>
-                                <li><strong>Hospedaje:</strong> Módulo Submarino Presurizado</li>
-                                <li><strong>Atracción Principal:</strong> Safari Abisal Térmico</li>
-                            </ul>
-                            <div class="destino-precio-reserva">
-                                <div class="destino-precio">
-                                    <span class="precio-label">Desde</span>
-                                    <span class="precio-monto">CLP 45.0M</span>
-                                </div>
-                                <a href="#planificador" class="boton-tarjeta-cta">Reservar ➔</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Tarjeta Destino 3: Nebulosa de Orión -->
-                    <article class="destino-tarjeta">
-                        <div class="destino-imagen-box">
-                            <img src="assets/dest_orion.png" alt="Estación de observación frente a la Nebulosa de Orión" class="destino-imagen">
-                            <span class="destino-categoria">Espacio Profundo</span>
-                        </div>
-                        <div class="destino-info">
-                            <h3 class="destino-titulo">Nebulosa de Orión: Vivero Estelar</h3>
-                            <p class="destino-descripcion">
-                                Navega en los bordes de la nebulosa más brillante del cielo nocturno. Sé testigo del nacimiento de nuevas estrellas desde el observatorio panorámico del crucero estelar Zenith.
-                            </p>
-                            <ul class="destino-detalles">
-                                <li><strong>Duración:</strong> 90 Días Terrestres</li>
-                                <li><strong>Hospedaje:</strong> Camarote Presidencial en Nave Nodriza</li>
-                                <li><strong>Espectáculo:</strong> Tormentas de Plasma Estelares</li>
-                            </ul>
-                            <div class="destino-precio-reserva">
-                                <div class="destino-precio">
-                                    <span class="precio-label">Desde</span>
-                                    <span class="precio-monto">CLP 120.0M</span>
-                                </div>
-                                <a href="#planificador" class="boton-tarjeta-cta">Reservar ➔</a>
-                            </div>
-                        </div>
-                    </article>
+                <div class="destinos-flex-container" id="contenedor-destinos">
+                    <!-- Las tarjetas de destinos se renderizan dinámicamente mediante JS -->
                 </div>
             </div>
         </section>
