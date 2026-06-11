@@ -35,6 +35,8 @@ Evaluacion Front End/
 │   ├── dest_mars.png          # Imagen destino: Marte (Domos de Olympus)
 │   ├── dest_orion.png         # Imagen destino: Nebulosa de Orión (Vivero Estelar)
 │   └── hero_space.png         # Imagen de presentación (Hero): Nave interestelar
+├── js/                        # Código de lógica interactiva y manipulación del DOM
+│   └── main.js                # Archivo JavaScript principal (filtrado, favoritos y simulación)
 ├── index.html                 # Código de estructura principal (HTML5 semántico)
 ├── styles.css                 # Hoja de estilos externa (CSS3, Flexbox y Animaciones)
 └── README.md                  # Documentación del proyecto (este archivo)
@@ -84,6 +86,13 @@ Para evitar el uso de marcadores de posición (*placeholders*) genéricos y elev
     ```
 *   **Explicación**: Este prompt se utilizó para consolidar las variables de CSS3 (Design Tokens), configurar las fuentes premium (`Space Grotesk` y `Outfit`), y estructurar los Flexbox de modo que fueran adaptables a cualquier dispositivo (responsivos). Asimismo, facilitó las reglas de diseño para la estética *Glassmorphism* (paneles semitransparentes con bordes claros y desenfoque de fondo) y personalizó las casillas de verificación (checkboxes y radios) para lograr un acabado futurista de alta calidad.
 
+### 4. Desarrollo de Interactividad con JavaScript Puro
+*   **Prompt**:
+    ```text
+    Genera un archivo main.js en JavaScript puro que use variables let y const, estructuras de control if y ciclos (forEach, filter), arreglos y objetos, funciones personalizadas y funciones flecha, manipulación del DOM (querySelector, addEventListener e inyección HTML dinámico con innerHTML) para implementar: 1. Un sistema de favoritos persistente usando localStorage, 2. Búsqueda y filtrado dinámico de destinos en tiempo real, 3. Un modal interactivo para mostrar la telemetría y confirmación del formulario de simulación de vuelo al hacer submit sin recargar la página.
+    ```
+*   **Explicación**: Este prompt se utilizó para definir la lógica e interactividad dinámicas que conectan el catálogo de destinos con la barra de búsqueda y categorías, gestionando además la persistencia en el navegador local y la retroalimentación visual avanzada tras el envío del formulario.
+
 ---
 
 ## 🛠️ Control de Versiones (Git)
@@ -105,6 +114,23 @@ Puedes inspeccionar el historial y el grafo de fusiones ejecutando en tu termina
 ```bash
 git log --graph --oneline --all
 ```
+
+---
+
+## 🧪 Validación y Correcciones Realizadas
+
+Para asegurar el correcto funcionamiento, compatibilidad y cumplimiento de los requerimientos de la evaluación, se llevaron a cabo las siguientes comprobaciones y ajustes:
+
+1. **Chequeo de Sintaxis de JavaScript**:
+   - Se ejecutó el análisis estático de sintaxis con Node.js (`node -c js/main.js`) para garantizar que no existieran errores sintácticos u omisiones en el archivo [main.js](file:///c:/Users/Leica/Desktop/Evaluacion%20Front%20End/js/main.js).
+2. **Validación del DOM e Identificadores**:
+   - Se ajustó el archivo [index.html](file:///c:/Users/Leica/Desktop/Evaluacion%20Front%20End/index.html) reemplazando el marcado estático de destinos por el contenedor dinámico `#contenedor-destinos`, asegurando que el script estuviera enlazado correctamente con el atributo `defer` para cargarse una vez que el DOM estuviese listo.
+3. **Prueba de Persistencia de Favoritos**:
+   - Se probó el almacenamiento local mediante `localStorage`. Al refrescar la página, el estado de los destinos favoritos se recupera y se dibuja correctamente en las tarjetas correspondientes.
+4. **Prueba de Filtros y Búsqueda Cruzados**:
+   - Se validó que la barra de búsqueda y los botones de categorías funcionaran en conjunto (por ejemplo, buscar "Domos" mientras la categoría "Planeta Rojo" está activa).
+5. **Simulación de Vuelo (Formulario)**:
+   - Se verificó que al presionar el botón de envío se previniera la recarga por defecto (`e.preventDefault()`), se extrajeran los valores seleccionados (incluyendo checkboxes y radios dinámicos) y se desplegara una ventana flotante modal futurista con efecto Glassmorphism que detalla la telemetría del viaje.
 
 ---
 
