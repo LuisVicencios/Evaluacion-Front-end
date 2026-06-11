@@ -2,6 +2,15 @@
  * COSMOVANGUARDIA - LÓGICA DE INTERACTIVIDAD (JavaScript Puro)
  * Temática: Agencia de Turismo Espacial
  * Características: Renderizado dinámico, Búsqueda, Filtrado, Favoritos con LocalStorage, Simulación Interactiva
+ * 
+ * Prompt de IA utilizado para estructurar este archivo:
+ * "Genera un archivo main.js en JavaScript puro que use variables let y const, estructuras de control if y ciclos 
+ * (forEach, filter), arreglos y objetos, funciones personalizadas y funciones flecha, manipulación del DOM 
+ * (querySelector, addEventListener e inyección HTML dinámico con innerHTML) para implementar: 
+ * 1. Un sistema de favoritos persistente usando localStorage, 
+ * 2. Búsqueda y filtrado dinámico de destinos en tiempo real, 
+ * 3. Un modal interactivo para mostrar la telemetría y confirmación del formulario de simulación de vuelo 
+ *    al hacer submit sin recargar la página."
  */
 
 // 1. ARREGLO DE OBJETOS: Base de datos de destinos interestelares

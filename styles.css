@@ -1234,6 +1234,12 @@ body {
 /* ==========================================================================
    14. ADICIONES DE INTERACTIVIDAD (Evaluación Sumativa 2)
    Panel de Filtros, Búsqueda, Favoritos y Modal de Simulación
+   
+   Prompt de IA utilizado para el diseño y maquetación de esta sección:
+   "Crea una hoja de estilos CSS3 moderna en modo oscuro, con variables de diseño, glassmorphism, 
+   flexbox para alinear menús y tarjetas, y efectos de iluminación neón en botones y campos de formulario. 
+   Añade además la barra de búsqueda y filtros con estilo Glassmorphic y sombras neón, botón de favoritos 
+   con halo de color magenta y un modal flotante e interactivo para confirmación de la simulación de vuelo."
    ========================================================================== */
 
 /* Contenedor del Panel de Filtros */
