@@ -82,18 +82,18 @@ Prompts utilizados para generar las ilustraciones iniciales (evitando el uso de 
 #### 1. Desarrollo de Lógica Interactiva (JavaScript Puro)
 *   **Prompt**:
 
-    Genera un archivo main.js en JavaScript puro que use variables let y const, estructuras de control if y ciclos, arreglos y objetos, funciones personalizadas y funciones flecha, manipulacion del DOM para implementar: 1. Un sistema de favoritos persistente usando localStorage, 2. Busqueda y filtrado de destinos, 3. Un modal interactivo para mostrar la telemetria y confirmacion del formulario de simulacion de vuelo al hacer submit sin recargar la página.
+    Genera un archivo main.js en JavaScript puro que use variables let y const, estructuras de control if y ciclos, arreglos y objetos, funciones personalizadas y funciones flecha, manipulacion del DOM para implementar: 1. Un sistema de favoritos persistente usando localStorage, 2. Busqueda y filtrado de destinos, 3. Un modal interactivo para mostrar la telemetria y confirmacion del formulario de simulacion de vuelo al hacer submit sin necesidad de recargar la página.
 
 
 
 #### 2. Ampliación del Catálogo de Destinos (IA de Imagen)
 Promptsutilizados para generar las ilustraciones de los 3 nuevos destinos adicionales:
-*   **Destino Titán (`dest_titan.png`)**:
-    *   *Prompt*: `Un puesto de avanzada científica futurista flotando sobre un lago de metano líquido de color naranja oscuro en la luna Titán de Saturno, Saturno visible en el cielo oscuro y brumoso, arte digital fotorrealista, iluminación cinematográfica, relación de aspecto 16:9.`
-*   **Destino Kepler-186f (`dest_kepler.png`)**:
-    *   *Prompt*: `Un majestuoso paisaje exoplanetario de Kepler-186f con plantas gigantes de follaje rojizo, soles gemelos poniéndose en el horizonte, domo de observación de alta tecnología, arte digital fotorrealista, iluminación cinematográfica, relación de aspecto 16:9.`
-*   **Destino Ceres (`dest_ceres.png`)**:
-    *   *Prompt*: `Una estación minera espacial masiva y futurista anclada dentro de un asteroide gris oscuro en el cinturón de asteroides, polvo brillante y sol distante, acoplamiento de nave espacial, arte digital fotorrealista, iluminación cinematográfica, relación de aspecto 16:9.`
+*   Destino titan:
+    *   Prompt: `Un puesto cientifico futurista flotando sobre un lago de metano liquido de color naranja oscuro en la luna, Saturno visible en el cielo oscuro y brumoso, arte digital, iluminacion cinematografica.`
+*   Destino Kepler-186f kepler :
+    *   Prompt: `Un paisaje planetario de Kepler con plantas gigantes de follaje rojizo, un par de soles poniendose en el horizonte,  un domo de observacion, arte digital.`
+*   Destino Ceres :
+    *   Prompt: `necesito que me generes una imagen de una estacion minera espacial y futurista dentro de un asteroide gris oscuro en un cinturon de asteroides, polvo brillante, acoplamiento de nave espacial, arte digital fotorrealista, iluminación cinematográfica. `
 
 ---
 
@@ -121,7 +121,7 @@ git log --graph --oneline --all
 
 ## 🧪 Validación y Correcciones Realizadas
 
-Para asegurar el correcto funcionamiento, compatibilidad y cumplimiento de los requerimientos de la evaluación, se llevaron a cabo las siguientes comprobaciones y ajustes:
+Para asegurar el correcto funcionamiento, compatibilidad y cumplimiento de los requerimientos, se llevaron a cabo las siguientes comprobaciones y ajustes:
 
 1. **Chequeo de Sintaxis de JavaScript**:
    - Se ejecutó el análisis estático de sintaxis con Node.js (`node -c js/main.js`) para garantizar que no existieran errores sintácticos u omisiones en el archivo [main.js](file:///c:/Users/Leica/Desktop/Evaluacion%20Front%20End/js/main.js).
